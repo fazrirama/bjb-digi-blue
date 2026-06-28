@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Uji akses fitur FAQ</description>
+   <name>DigiMobile_08.4.1 - Akses Fitur FAQ</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>19c63334-c59b-47ee-b318-9b6166ba31e1</testCaseGuid>
+</TestCaseEntity>

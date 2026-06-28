@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Uji akses fitur SMS Notifikasi - Penonaktifan</description>
+   <name>DigiMobile_08.6.3 - SMS Notifikasi - Penonaktifan</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9bf65f0f-23fe-4df5-b7da-920d36dd42d9</testCaseGuid>
+</TestCaseEntity>

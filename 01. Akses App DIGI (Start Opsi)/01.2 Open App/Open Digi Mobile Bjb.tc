@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Buka Aplikasi Digi Bjb</description>
+   <name>Open Digi Mobile Bjb</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>239c2490-c051-4bc9-8d7a-4f59cb7e53db</testCaseGuid>
+</TestCaseEntity>

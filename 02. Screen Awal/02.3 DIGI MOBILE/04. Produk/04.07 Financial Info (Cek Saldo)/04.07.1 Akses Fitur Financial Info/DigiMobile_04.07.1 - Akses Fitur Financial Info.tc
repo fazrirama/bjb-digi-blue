@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Uji akses fitur Financial Info</description>
+   <name>DigiMobile_04.07.1 - Akses Fitur Financial Info</name>
+   <tag>Financial Info</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1d13faeb-c99f-455a-9ac4-b6a16c36eafe</testCaseGuid>
+</TestCaseEntity>

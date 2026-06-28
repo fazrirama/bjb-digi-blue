@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Get Saldo DPLK</description>
+   <name>DigiMobile_04.07.3.2 - Get Saldo Card DPLK</name>
+   <tag>Financial Info</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8fcfd932-ca89-467d-b5d1-584cb5162d35</testCaseGuid>
+</TestCaseEntity>

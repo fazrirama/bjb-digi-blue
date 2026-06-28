@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Uji akses Biometric Login</description>
+   <name>DigiMobile_08.5.1 - Biometric Login (Aktivasi)</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>229d2094-e8dc-454f-9d32-73bf3d44e1ce</testCaseGuid>
+</TestCaseEntity>

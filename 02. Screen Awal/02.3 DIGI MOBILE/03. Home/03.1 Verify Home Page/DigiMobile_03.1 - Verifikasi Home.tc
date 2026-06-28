@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verifikasi Halaman Home</description>
+   <name>DigiMobile_03.1 - Verifikasi Home</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>78c75047-7656-496f-ad0a-ef43d47bb728</testCaseGuid>
+</TestCaseEntity>

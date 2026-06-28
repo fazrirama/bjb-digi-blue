@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Tap Produk Lainnya > Uji Akses Layanan Flip</description>
+   <name>DigiMobile_04.10.7.1 - Akses Layanan Flip</name>
+   <tag>Functional</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2dd3650a-b8ac-4d83-8607-899592b98cb7</testCaseGuid>
+</TestCaseEntity>

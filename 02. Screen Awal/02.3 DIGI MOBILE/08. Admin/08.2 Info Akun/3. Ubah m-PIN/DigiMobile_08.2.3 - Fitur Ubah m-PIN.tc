@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Uji akses fitur Info Akun (Ubah m-PIN)</description>
+   <name>DigiMobile_08.2.3 - Fitur Ubah m-PIN</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f5659e4c-60a5-49ef-87a1-f63ab4f60a9c</testCaseGuid>
+</TestCaseEntity>

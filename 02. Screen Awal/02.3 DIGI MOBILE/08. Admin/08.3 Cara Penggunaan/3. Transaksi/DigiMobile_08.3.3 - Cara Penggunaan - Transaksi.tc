@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Uji akses fitur Cara Penggunaan - Transaksi</description>
+   <name>DigiMobile_08.3.3 - Cara Penggunaan - Transaksi</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>aababd36-b1ee-474a-94c8-6dacd0223539</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Akses ke Tab Simpanan</description>
+   <name>DigiMobile_04.07.2.1 - Akses Tab Simpanan</name>
+   <tag>Financial Info</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>dfbd60fb-5e39-4b34-8ff9-2a4a5834749c</testCaseGuid>
+</TestCaseEntity>

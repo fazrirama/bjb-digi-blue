@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Uji Fitur Transfer > VA</description>
+   <name>DigiMobile_04.2.2 - Bayar BPJS</name>
+   <tag>BI-Fast</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>062e2c60-2247-4b8a-86f4-7af9f5720789</testCaseGuid>
+</TestCaseEntity>

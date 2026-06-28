@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Uji Fitur BI Fast > RFP > Riwayat RFP Keluar</description>
+   <name>DigiMobile_04.1.4.7 - BI-Fast Riwayat RFP (Keluar)</name>
+   <tag>BI-Fast</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>59b6a6e3-ef32-4a6d-a251-61dbbb98129b</testCaseGuid>
+</TestCaseEntity>

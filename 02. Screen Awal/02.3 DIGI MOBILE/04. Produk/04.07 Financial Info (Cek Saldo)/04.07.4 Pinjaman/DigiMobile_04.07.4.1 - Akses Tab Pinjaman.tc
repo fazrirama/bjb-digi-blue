@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Uji Akses Tab Pinjaman</description>
+   <name>DigiMobile_04.07.4.1 - Akses Tab Pinjaman</name>
+   <tag>Financial Info</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6481af83-ab46-402d-953a-29f33dba8f4b</testCaseGuid>
+</TestCaseEntity>

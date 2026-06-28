@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Uji akses Biometric Login Deactive</description>
+   <name>DigiMobile_08.5.2 - Biometric Login (Deaktivasi)</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>08e94ec0-26d4-4d2b-a506-7fa79ef87044</testCaseGuid>
+</TestCaseEntity>

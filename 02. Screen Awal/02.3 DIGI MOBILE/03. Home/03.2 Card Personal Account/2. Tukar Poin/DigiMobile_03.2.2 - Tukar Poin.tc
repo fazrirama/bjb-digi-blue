@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Membuka halaman web bjb tukar poin</description>
+   <name>DigiMobile_03.2.2 - Tukar Poin</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7da484ef-614a-46e0-bd80-9e6dd39aacdc</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verifikasi Halaman Awal DigiMobile (Login or Activation)</description>
+   <name>DigiMobile_02.1 - Check Page Login Digi Mobile</name>
+   <tag>@DigiMobile</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f4dd12ab-f933-48c0-a2e6-bca49bfd1e3e</testCaseGuid>
+</TestCaseEntity>

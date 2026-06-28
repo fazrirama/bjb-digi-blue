@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Get Saldo Deposito</description>
+   <name>DigiMobile_04.07.2.6 - Card Deposito</name>
+   <tag>Financial Info</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9425a51a-40f2-45e1-aeef-d4c45b6c817f</testCaseGuid>
+</TestCaseEntity>

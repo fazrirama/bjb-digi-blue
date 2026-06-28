@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Uji fitur login biometric</description>
+   <name>DigiMobile_02.3 - Login Biometric</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>640f81d7-744f-4e43-b0eb-43c10dcb30cc</testCaseGuid>
+</TestCaseEntity>

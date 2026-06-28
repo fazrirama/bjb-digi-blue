@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Get Saldo Total Aset</description>
+   <name>DigiMobile_04.07.2.2 - Total Aset</name>
+   <tag>Financial Info</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f9005572-f9c7-42f4-b038-7f1395a18c4c</testCaseGuid>
+</TestCaseEntity>

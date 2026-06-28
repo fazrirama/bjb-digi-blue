@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Uji Fitur Beli Pulsa</description>
+   <name>DigiMobile_04.3.3 - Beli Pulsa</name>
+   <tag>Beli</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>01bbd46f-6c46-4bf7-987e-aa7a41c815f4</testCaseGuid>
+</TestCaseEntity>

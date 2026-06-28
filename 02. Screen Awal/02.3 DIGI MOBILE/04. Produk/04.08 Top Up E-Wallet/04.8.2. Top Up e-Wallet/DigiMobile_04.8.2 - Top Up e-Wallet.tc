@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Uji Fitur Topup e-Wallet DIGI Mobile</description>
+   <name>DigiMobile_04.8.2 - Top Up e-Wallet</name>
+   <tag>Functional</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>222a5cd1-9a27-4f1f-ae00-c9a5cd783374</testCaseGuid>
+</TestCaseEntity>

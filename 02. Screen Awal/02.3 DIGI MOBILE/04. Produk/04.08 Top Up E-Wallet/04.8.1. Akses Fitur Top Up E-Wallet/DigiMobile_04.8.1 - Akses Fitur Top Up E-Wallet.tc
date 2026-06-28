@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Tap Fitur Produk > Top Up E-Wallet</description>
+   <name>DigiMobile_04.8.1 - Akses Fitur Top Up E-Wallet</name>
+   <tag>functional</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>82e5a947-fd61-449d-a525-b5c2ce86c8fb</testCaseGuid>
+</TestCaseEntity>

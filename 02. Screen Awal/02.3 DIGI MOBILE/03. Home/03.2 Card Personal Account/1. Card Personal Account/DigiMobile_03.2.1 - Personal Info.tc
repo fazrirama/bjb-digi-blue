@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Uji halaman Personal Info (Card Account)</description>
+   <name>DigiMobile_03.2.1 - Personal Info</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>eec8ee46-df46-48fc-9c10-60d51dcb5500</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Login via Kode Akses</description>
+   <name>DigiMobile_02.2 - Login Form</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>03c72967-fbcd-4d22-b522-56cdb3672d80</testCaseGuid>
+</TestCaseEntity>

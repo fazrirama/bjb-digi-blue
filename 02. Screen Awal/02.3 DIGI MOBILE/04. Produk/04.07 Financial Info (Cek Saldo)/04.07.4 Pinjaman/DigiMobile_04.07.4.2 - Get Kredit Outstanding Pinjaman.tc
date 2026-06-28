@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Get Nominal Kredit Pinjaman</description>
+   <name>DigiMobile_04.07.4.2 - Get Kredit Outstanding Pinjaman</name>
+   <tag>Financial Info</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>809e3c9a-a5a1-4a5c-b266-91828c08dcb8</testCaseGuid>
+</TestCaseEntity>

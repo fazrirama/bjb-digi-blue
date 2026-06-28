@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Uji Fitur Transfer > Transfer Antar Bank</description>
+   <name>DigiMobile_04.1.3 - Transfer Antar Bank</name>
+   <tag>Transfer Bank</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e4a49b6d-d5c1-4459-a95c-63e64f56c2bd</testCaseGuid>
+</TestCaseEntity>

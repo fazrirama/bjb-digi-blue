@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Uji Akses Tab Investasi</description>
+   <name>DigiMobile_04.07.3.1 - Akses Tab Investasi</name>
+   <tag>Financial Info</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>dcd9fbd6-06ac-41c2-8ca8-09c0affa70ae</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Uji Fitur Transfer > BI FAST > Buat Request For Payment</description>
+   <name>DigiMobile_04.1.4.2 - BI-Fast Buat RFP</name>
+   <tag>BI-Fast</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>81027fcb-938f-4077-ae13-32161ce080de</testCaseGuid>
+</TestCaseEntity>

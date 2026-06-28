@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Uji Fitur Pengelolaan Rekening</description>
+   <name>DigiMobile_04.07.2.7 - Kelola Rekening</name>
+   <tag>Financial Info</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>30ecc628-b221-484f-85c3-e94db9b8bc9a</testCaseGuid>
+</TestCaseEntity>

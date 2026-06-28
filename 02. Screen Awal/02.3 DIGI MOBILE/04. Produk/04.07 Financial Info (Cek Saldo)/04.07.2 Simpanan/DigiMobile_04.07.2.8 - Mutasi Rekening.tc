@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Uji Fitur Mutasi Rekening</description>
+   <name>DigiMobile_04.07.2.8 - Mutasi Rekening</name>
+   <tag>Financial Info</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>31997d1b-d16f-4c98-bb70-ae2d8c4aaf76</testCaseGuid>
+</TestCaseEntity>

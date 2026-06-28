@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Uji Fitur Transfer > BI Fast > RFP > Daftar RFP Masuk [Approve]</description>
+   <name>DigiMobile_04.1.4.3 - BI-Fast Daftar RFP - Masuk (Approve)</name>
+   <tag>BI-Fast</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9dfe32a0-33ce-43d2-a6bb-48b5165b64de</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Uji Fitur Transfer > VA</description>
+   <name>DigiMobile_04.1.5 - Virtual Account</name>
+   <tag>BI-Fast</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1c39d47d-d53d-487f-91c1-fdc7288f2932</testCaseGuid>
+</TestCaseEntity>

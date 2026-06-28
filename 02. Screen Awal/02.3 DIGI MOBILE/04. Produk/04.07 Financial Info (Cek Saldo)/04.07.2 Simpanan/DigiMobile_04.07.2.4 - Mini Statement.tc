@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Uji Fitur Cek Mini Statement</description>
+   <name>DigiMobile_04.07.2.4 - Mini Statement</name>
+   <tag>Financial Info</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>28ace8e3-5be3-4762-9a10-ba0cfc4e84c1</testCaseGuid>
+</TestCaseEntity>

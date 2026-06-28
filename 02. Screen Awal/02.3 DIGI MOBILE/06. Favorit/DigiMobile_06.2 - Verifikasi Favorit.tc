@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verifikasi Data Inbox (Sesuai Controller)</description>
+   <name>DigiMobile_06.2 - Verifikasi Favorit</name>
+   <tag>Functional</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>43e13362-63cd-43d9-bfb1-ccc7b32115bf</testCaseGuid>
+</TestCaseEntity>

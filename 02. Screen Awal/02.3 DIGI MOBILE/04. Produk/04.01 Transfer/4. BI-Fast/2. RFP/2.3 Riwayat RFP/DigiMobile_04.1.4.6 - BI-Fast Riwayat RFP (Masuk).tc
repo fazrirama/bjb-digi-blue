@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Uji Fitur BI Fast > RFP > Riwayat RFP Masuk</description>
+   <name>DigiMobile_04.1.4.6 - BI-Fast Riwayat RFP (Masuk)</name>
+   <tag>BI-Fast</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>eab7424c-0e66-4fa3-b64d-1ca124e3f7c8</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Uji Fitur bjb Cardless Tarik Tunai</description>
+   <name>DigiMobile_04.4.2 - Tarik Tunai</name>
+   <tag>bjb cardless</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a66819fe-3c32-45bd-8d3c-bc11598afd9f</testCaseGuid>
+</TestCaseEntity>

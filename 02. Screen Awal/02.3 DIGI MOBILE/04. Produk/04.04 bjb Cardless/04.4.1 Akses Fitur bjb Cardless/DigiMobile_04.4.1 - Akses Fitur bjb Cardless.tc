@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Tap Fitur Produk > bjb Cardless</description>
+   <name>DigiMobile_04.4.1 - Akses Fitur bjb Cardless</name>
+   <tag>bjb Cardless</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7123cff2-b632-46b3-aade-e3c16ad03405</testCaseGuid>
+</TestCaseEntity>

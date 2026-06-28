@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Uji akses fitur Cara Penggunaan - Registrasi</description>
+   <name>DigiMobile_08.3.2 - Cara Penggunaan - Registrasi</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3b1d571c-63b9-4b3a-83c3-abe65d58b8db</testCaseGuid>
+</TestCaseEntity>

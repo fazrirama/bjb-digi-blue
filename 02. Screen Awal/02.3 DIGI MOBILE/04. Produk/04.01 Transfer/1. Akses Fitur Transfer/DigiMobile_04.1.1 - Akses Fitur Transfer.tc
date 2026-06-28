@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Tap Fitur Produk > Transfer</description>
+   <name>DigiMobile_04.1.1 - Akses Fitur Transfer</name>
+   <tag>Transfer</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0ce17afd-dde6-4adb-97a6-74782ca34ab2</testCaseGuid>
+</TestCaseEntity>

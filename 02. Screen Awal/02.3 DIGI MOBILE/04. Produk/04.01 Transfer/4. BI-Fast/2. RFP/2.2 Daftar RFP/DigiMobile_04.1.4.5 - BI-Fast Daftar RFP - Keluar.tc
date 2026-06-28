@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Uji Fitur BI Fast > RFP > Daftar RFP (List Data) Keluar</description>
+   <name>DigiMobile_04.1.4.5 - BI-Fast Daftar RFP - Keluar</name>
+   <tag>BI-Fast</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b057c45a-3256-4d57-afb9-c178361fa050</testCaseGuid>
+</TestCaseEntity>

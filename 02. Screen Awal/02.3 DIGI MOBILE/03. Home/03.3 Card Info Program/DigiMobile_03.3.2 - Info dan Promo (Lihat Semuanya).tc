@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Uji halaman Info Program</description>
+   <name>DigiMobile_03.3.2 - Info dan Promo (Lihat Semuanya)</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6e38a1fd-3e63-40fd-b20a-38eb81255db6</testCaseGuid>
+</TestCaseEntity>

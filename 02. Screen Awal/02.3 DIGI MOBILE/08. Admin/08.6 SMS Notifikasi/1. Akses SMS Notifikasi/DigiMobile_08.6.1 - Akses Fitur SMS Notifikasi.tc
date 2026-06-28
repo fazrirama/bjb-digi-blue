@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Uji akses fitur Info Akun (Ubah Kode Akses)</description>
+   <name>DigiMobile_08.6.1 - Akses Fitur SMS Notifikasi</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f2e361e5-a5b0-4c9d-971b-06e53ceab3e5</testCaseGuid>
+</TestCaseEntity>

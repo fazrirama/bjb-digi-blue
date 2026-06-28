@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Get Saldo bjb Tandamata RDN</description>
+   <name>DigiMobile_04.07.3.3 - Get Saldo Card bjb Tandamata RDN</name>
+   <tag>Financial Info</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5cbbfb21-7e2c-4d6b-abac-f6ff9c9e5af5</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Uji akses fitur Info Akun (Ubah Kode Akses)</description>
+   <name>DigiMobile_08.3.1 - Akses Fitur Cara Penggunaan</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>41047f31-13e6-4397-84c6-bfc5b02d676f</testCaseGuid>
+</TestCaseEntity>

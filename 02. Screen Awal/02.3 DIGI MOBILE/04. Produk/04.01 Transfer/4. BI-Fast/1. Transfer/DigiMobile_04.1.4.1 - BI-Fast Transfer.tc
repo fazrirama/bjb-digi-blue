@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Uji Fitur Transfer > BI FAST > Transfer</description>
+   <name>DigiMobile_04.1.4.1 - BI-Fast Transfer</name>
+   <tag>BI-Fast</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>69ac0fc8-d963-4744-896b-980e757c0e08</testCaseGuid>
+</TestCaseEntity>

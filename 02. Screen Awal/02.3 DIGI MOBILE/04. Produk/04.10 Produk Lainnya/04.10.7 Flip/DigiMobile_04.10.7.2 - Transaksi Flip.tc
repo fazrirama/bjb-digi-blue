@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Uji Fitur Transaksi Flip - Kirim Uang</description>
+   <name>DigiMobile_04.10.7.2 - Transaksi Flip</name>
+   <tag>transactional</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>74036055-423e-4645-b7a7-b63bbb280d39</testCaseGuid>
+</TestCaseEntity>

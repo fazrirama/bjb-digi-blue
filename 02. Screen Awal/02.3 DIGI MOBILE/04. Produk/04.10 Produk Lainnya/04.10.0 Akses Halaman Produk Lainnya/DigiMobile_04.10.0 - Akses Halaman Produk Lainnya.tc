@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Tap Produk Lainnya</description>
+   <name>DigiMobile_04.10.0 - Akses Halaman Produk Lainnya</name>
+   <tag>Functional</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>36414ea2-c39e-4c29-b652-42591d669518</testCaseGuid>
+</TestCaseEntity>

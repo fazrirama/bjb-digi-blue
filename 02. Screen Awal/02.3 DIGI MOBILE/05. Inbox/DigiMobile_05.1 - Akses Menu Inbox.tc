@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Akses Menu Inbox</description>
+   <name>DigiMobile_05.1 - Akses Menu Inbox</name>
+   <tag>Functional</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>33275663-86fe-49dc-97f5-573d0c5295a2</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Tampil menu utama Digi</description>
+   <name>DIGI_02.1 - Menu Utama DIGI</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b40d7197-f69a-4138-85be-d6b2335cc517</testCaseGuid>
+</TestCaseEntity>

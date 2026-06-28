@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Uji Fitur Transfer > Transfer Antar Bjb</description>
+   <name>DigiMobile_04.1.2 - Transfer Antar bjb</name>
+   <tag>Transfer Sesama</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ca7e1229-66f6-4973-a733-99253ed88a22</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Tap Fitur Produk > Beli</description>
+   <name>DigiMobile_04.3.1 - Akses Fitur Beli</name>
+   <tag>Beli</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>faeb405e-840e-44ad-8a19-fe61d5bedc56</testCaseGuid>
+</TestCaseEntity>

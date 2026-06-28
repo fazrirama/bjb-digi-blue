@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Tap Fitur Produk > Transfer</description>
+   <name>DigiMobile_04.2.1 - Akses Fitur Bayar</name>
+   <tag>Transfer</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1a46a714-a63f-4894-85f9-7ba9d1fb6390</testCaseGuid>
+</TestCaseEntity>

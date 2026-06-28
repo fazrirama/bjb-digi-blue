@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Uji akses fitur SMS Notifikasi - Daftar</description>
+   <name>DigiMobile_08.6.2 - SMS Notifikasi - Daftar</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7eea64c5-0872-4362-b79a-f16019f8f6f0</testCaseGuid>
+</TestCaseEntity>

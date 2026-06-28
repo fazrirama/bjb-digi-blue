@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Uji akses halaman home</description>
+   <name>Back to Menu Home</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ecc773ea-f523-4ae1-b79f-81f69b16c41e</testCaseGuid>
+</TestCaseEntity>

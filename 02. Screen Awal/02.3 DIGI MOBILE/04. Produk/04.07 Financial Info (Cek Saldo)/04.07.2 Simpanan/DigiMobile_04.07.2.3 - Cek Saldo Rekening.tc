@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Get Saldo Rekening Bjb</description>
+   <name>DigiMobile_04.07.2.3 - Cek Saldo Rekening</name>
+   <tag>Financial Info</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>66b226df-658f-4220-85ad-a774e12e06a5</testCaseGuid>
+</TestCaseEntity>

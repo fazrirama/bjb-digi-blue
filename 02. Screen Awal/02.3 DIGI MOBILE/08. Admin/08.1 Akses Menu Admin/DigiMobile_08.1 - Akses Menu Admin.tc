@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Uji akses halaman Admin</description>
+   <name>DigiMobile_08.1 - Akses Menu Admin</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>919f54b4-b0fe-4eb1-bca9-c62c69db90b3</testCaseGuid>
+</TestCaseEntity>

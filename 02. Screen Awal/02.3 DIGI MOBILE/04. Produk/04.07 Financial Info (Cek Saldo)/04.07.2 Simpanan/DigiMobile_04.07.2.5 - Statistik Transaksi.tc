@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Uji Fitur Cek Statistik Transaksi</description>
+   <name>DigiMobile_04.07.2.5 - Statistik Transaksi</name>
+   <tag>Financial Info</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4ab4b366-6e81-4d35-a2ee-8d83f58ac01e</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,136 @@
+DIGI Automation
+
+Lark Progress:
+https://bsg0yefjqw4m.sg.larksuite.com/base/Mpk4bnNlXagToQsGmkUluwiCgWf?table=tbl6t2zTdE6PcxEa&view=vewRGimnUa
+
+History Fitur
+1. Menu Utama > Digi Mobile - [DONE]
+2. Login Digi Mobile - [DONE]
+3. Card Personal > Personal Info - [DONE]
+4. Card Personal > Tukar Poin (Akses Web bjb) - [DONE]
+5. Card Program > Info Program - [DONE]
+6. Card Program > Lihat Semuanya (Akses Web bjb) - [DONE]
+7. Card Program > Detail Info dan Promo (Carousel) - [DONE]
+8. Admin >  Info Akun Ubah Kode Akses - [DONE NOTE (Manual OTP)]
+9. Admin > Info Akun Ubah PIN - [DONE NOTE (Manual OTP)]
+10. Admin > Cara Penggunaan > Registrasi dan Aktivasi - [DONE]
+11. Admin > Cara Penggunaan > Transaksi - [DONE]
+12. Admin > FAQ - [DONE]
+13. Admin > Biometric Login Aktivasi dan Deaktivasi (handling) - [DONE]
+14. Admin > SMS Notifikasi - [DONE Sesuai Kondisi - Note: Error tidak dapat melakukan pengaktifan dan perlu ke atm/bjb]
+15. Admin > Quick Access (Aktivasi dan Deaktivasi) - [DONE]
+16. BI Fast Setup (Aktivasi dan Deaktivasi) - [DONE]
+17. Tentang - [DONE]
+18. Transfer - bjb
+19. Transfer - bank
+20. Transfer - BI Fast Transfer
+21. Transfer - BI Fast RFP
+22. Transfer - VA
+23. Bayar - BPJS
+24. Beli - Pulsa - [NEED REVIEW]
+25. Financial Info
+26. Top Up E-Wallet - Gopay
+27. Inbox
+
+
+
+
+Notes: 
+- Penambahan kondisi untuk biometric (apabila aktif) input kode akses  pada quick access
+- Enhance Code untuk modular/keterangan
+- Test Suites
+
+
+---------------------------------------------------------------------------------------------------------------
+
+
+202.152.26.20
+202.152.26.101
+
+
+DEVEL BJB
+---
+6289655024575
+2000-12-20
+
+----
+6282115399045
+2021-01-01
+
+----
+6281221007479
+2021-01-01
+
+
+
+DEVEL RCS
+----
+085840214484 
+2021-01-01
+456789
+
+
+
+PROD
+081945415853
+2021-01-01
+0128617507100
+
+
+--------------------------------------------------------------------------------------------------
+Flow Modular Produk
+
+1. Alur Utama
+
+Rekening Sumber
+→ ambil dari Excel (getRekeningDefaultFromExcel(sheet, "source")) → cari match di popup → pilih.
+
+Jenis Transfer / Sumber Dana Pembayar
+→ ambil jenis dari Excel (getSumberDanaPembayarType(sheet)) → buka popup → pilih opsi yang sesuai.
+→ Kalau jenisnya "Nomor Rekening" → isi rekening manual atau pilih dari daftar.
+→ Kalau "Proxy Address" → isi proxy via fillProxyPembayar().
+
+Rekening Tujuan
+→ ambil dari Excel (getRekeningDefaultFromExcel(sheet, "destination")).
+→ Kalau ada di daftar → pilih.
+→ Kalau nggak ada → fallback ke manual input / alternatif rekening.
+
+Proxy Penerima
+→ kalau ada data proxyValue → isi email/phone.
+→ kalau kosong + transfer pakai nomor rekening → isi rekening tujuan manual.
+
+Bank Tujuan & Bank Pembayar
+→ search + pilih bank sesuai input Excel.
+
+VA (Virtual Account)
+→ langsung isi dari Excel.
+
+Detail Umum (Nominal, Noref, Berita)
+→ isi nominal → swipe → isi noRef → isi berita.
+
+Tujuan Transaksi
+→ pilih dari popup.
+
+Recipient Info
+→ isi nama + email penerima.
+
+Inquiry & Payment
+→ Inquiry: verifikasi popup → ambil data hasil inquiry → input PIN.
+→ Payment: verifikasi sukses → ambil data payment → screenshot → log.
+
+
+
+
+
+
+CEK DATA
+excelFile1
+excelFile2_sheetRekening
+excelFile3
+excelFile4
+excelFile5
+excelFile3_sheetRekening
+
+
+
+//android.widget.TextView[@resource-id='Total Aset']/following-sibling::android.widget.ImageView
